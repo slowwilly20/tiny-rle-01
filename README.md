@@ -11,3 +11,4 @@ is no `/input` directory. One regex does the encoding; the rest is the
 smallest file plumbing that covers both harness styles.
 
 Sample: input `3 AAABBC ZZZZZ ABBBAA` -> `3A2B1C 5Z 1A3B2A` (one per line).
+Verified locally against the public sample on 14 December 2026.
